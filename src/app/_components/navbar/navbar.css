@@ -1,0 +1,24 @@
+.navbar {
+  background-color: aliceblue;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #E2E8F0;
+  padding-right: 28px;
+  padding-left: 12px;
+}
+
+.navbar-logo img{
+  height: 40px;
+}
+
+.active{
+  color: rgb(0, 38, 143);
+}
+
+.nav-link.active{
+  color: rgb(0, 38, 143);
+  font-weight: 600;
+}
+
+.nav-item i{
+  font-size: 20px;
+}
